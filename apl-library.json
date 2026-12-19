@@ -1,0 +1,20 @@
+{
+  "name": "latch_data_validation",
+  "package": "latch-data-validation",
+  "version": "1.0.0",
+  "title": "مكتبة latch_data_validation للغة APL",
+  "description": "مكتبة latch_data_validation للغة APL. كلمات عربية للغة APL تلف حزمة latch_data_validation.",
+  "entry": "latch_data_validation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "latch-data-validation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "latch_data_validation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-latch_data_validation"
+}
